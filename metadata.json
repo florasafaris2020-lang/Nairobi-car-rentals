@@ -1,0 +1,6 @@
+{
+  "name": "TSM Tours & Travel — Car Rentals",
+  "description": "Book executive SUVs, sedans, family MPVs, and safari tour vehicles in Nairobi under sleek12. Contact S.Lakhani on +254101490036.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
